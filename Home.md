@@ -1,5 +1,5 @@
 ## Project Roadmap
-This is a rough roadmap of this project and is intended towards providing students a list of features required in this project and how to get there.
+This is a rough roadmap of this project and is intended towards providing students a list of features that are required in this project and help them plan on how to get there.
 
 1. - [ ] Create a basic UI
    1. - [x] TextView for CountDownTimer
