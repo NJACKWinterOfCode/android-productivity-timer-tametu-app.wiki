@@ -12,8 +12,8 @@ This is a rough roadmap of this project and is intended towards providing studen
       2. - [ ] Tickmarks indicating number of completed sessions
 2. - [ ] Java Logic for ContDownTimer TextView
 3. - [ ] Java Logic for Work / Break Cycles (Shared Preferences preferably)
-4. - [ ] Create a Settings Activity which opens by the Settings Button
-    1. - [ ] 3 Spinners each for Session, Short Break, and Long Break duration (Use Share Preferences)
+4. - [x] Create a Settings Activity which opens by the Settings Button
+    1. - [x] 3 Spinners each for Session, Short Break, and Long Break duration (Use Share Preferences)
     2. - [ ] Java Logic for Spinners
 5. - [ ] Java Logic for the 'Complete Session Button'
 6. - [ ] Alert Dialog that pops at the end of a session
