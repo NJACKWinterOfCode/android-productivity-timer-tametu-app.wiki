@@ -7,8 +7,9 @@ As on 15/11/2018 the app is functional with its core features.
    1. - [ ] Slide Transition while navigating to and from Settings Activity
    2. - [ ] Button press feedback for ✔ and ⚙
 3. - [ ] App usability improvements
-   1. - [ ] Separate _completed tasks_ counter for the current task (as shown on the card) and for Work/Break logic.
-   2. - [ ] Work/Break logic counter resets after *8 hours* of inactivity.
+   1. - [ ] Separate _completed tasks_ counter for the current task (as shown on the card) and for Work/Break logic
+   2. - [ ] Work/Break logic counter resets after *8 hours* of inactivity
+   3. - [ ] Volume Sliders for Ticking and ringing sounds
 3. - [ ] Task Card Usability
    1. - [ ] UI Refinements
       1. - [ ] Remove "Current Task" and "Change" labels
