@@ -16,6 +16,6 @@ As on 15/11/2018 the app is functional with its core features.
 4. - [ ] Service Notification Changes
    1. - [ ] Notifications shows time remaining
    2. - [ ] Shouldn't Pop-up when service started
-   3. - [ ] Icon visibility
+   3. - [x] Icon visibility
 5. - [x] Notifications when service ends
 6. - [ ] Action Buttons on Notifications
