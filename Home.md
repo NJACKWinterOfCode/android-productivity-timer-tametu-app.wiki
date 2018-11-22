@@ -4,7 +4,7 @@ As on 15/11/2018 the app is functional with its core features.
 
 1. - [ ] Prototype a UI Mockup
 2. - [ ] UI refinements
-   1. - [ ] Slide Transition while navigating to and from Settings Activity
+   1. - [x] Slide Transition while navigating to and from Settings Activity
    2. - [ ] Button press feedback for ✔ and ⚙
 3. - [ ] App usability improvements
    1. - [ ] Separate _completed tasks_ counter for the current task (as shown on the card) and for Work/Break logic
