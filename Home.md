@@ -23,7 +23,7 @@ As on 15/11/2018 the app is functional with its core features.
    3. - [x] Icon visibility
 5. - [x] Notifications when service ends
 6. - [ ] Action Buttons on Notifications
-   1. - [ ] Buttons required when Pomodoro Timer is running: _1. ✔ Complete_ and _2. ❌ Cancel_
+   1. - [x] Buttons required when Pomodoro Timer is running: _1. ✔ Complete_ and _2. ❌ Cancel_
    2. - [ ] Button required when Pomodoro Session is complete: _1.▶ Start Break_
-   3. - [ ] Button required when Break Timer is running: _1. ❌ Cancel Break_
+   3. - [x] Button required when Break Timer is running: _1. ❌ Cancel Break_
    4. - [ ] Button required when Break is complete: _1.▶ Start Pomodoro_
