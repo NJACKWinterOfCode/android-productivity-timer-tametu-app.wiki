@@ -6,14 +6,14 @@ As on 15/11/2018 the app is functional with its core features.
 2. - [x] UI refinements
    1. - [x] Slide Transition while navigating to and from Settings Activity
    2. - [x] Button press feedback for ✔ and ⚙
-3. - [ ] App usability improvements
+3. - [x] App usability improvements
    1. - [x] Separate _completed tasks_ counter for the current task (as shown on the card) and for Work/Break logic
    2. - [x] Work/Break logic counter resets after *4 hours* of inactivity
-   3. - [ ] Volume Sliders for Ticking and ringing sounds
-3. - [ ] Task Card Usability
-   1. - [ ] UI Refinements
+   3. - [x] Volume Sliders for Ticking and ringing sounds
+3. - [x] Task Card Usability
+   1. - [x] UI Refinements
       1. - [x] Remove "Current Task" and "Change" labels
-      2. - [ ] Remove "Work sessions completed" label and replace the numeric count with checkmarks
+      2. - [x] Remove "Work sessions completed" label and replace the numeric count with checkmarks
    2. - [x] Logic
       1. - [x] Clicking inside the card allows editing
       2. - [x] Task name is saved as a SharedPreference. _Only one task name at a time. List not required_
